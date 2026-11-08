@@ -8,6 +8,109 @@ Before versions were dates, builds were numbered 0.1.0 (12 to 21 October) and 0.
 21 October); each day's work is listed here under its date. Lane Studio is built on iD 2.43.0-dev;
 for the changes in iD itself, see [iD's changelog](https://github.com/openstreetmap/iD/blob/develop/CHANGELOG.md).
 
+# 26.11.08r4
+##### 2026-Nov-08
+
+#### Editing
+* The walkthrough (Help → Start the walkthrough, or from the welcome screen) is Lane Studio's own: what it adds to
+  iD, in five short chapters (Welcome, Lanes, Roadside, Tools, Start editing), on the practice data with lanes drawn
+* The Help pane starts with Lane Studio's pages: Lane Studio, lanes and road fields, roadside and parking, tools, and
+  what is drawn
+
+#### Website
+* The front page and the README mention the walkthrough and help pages
+
+#### Behind the scenes
+* The documents and the GitHub wiki are rewritten short and split into pages: the guide has a page per area in
+  `docs/guide/` (getting started, lanes, road fields, roadside, street parking, junctions, crossings and markings,
+  areas and surfaces, signs, railways, tools, checks) and developers have theirs in `docs/develop/`; the wiki's
+  sidebar nests them under Guide and Developers
+* Two iD hooks, keeping iD's behaviour by default: `uiIntroSetChapters` (the walkthrough's chapters) and
+  `uiPaneHelpAddDocs` (help pages before iD's)
+* CLAUDE.md asks every change to keep the wiki, walkthrough and help short and up to date
+
+# 26.11.08r3
+##### 2026-Nov-08
+
+#### Editing
+* A Measure tool in the top bar: click two points on the imagery to measure between them, then set the distance
+  as the road's width, a lane's width, or the pavement, cycle lane, hard shoulder or parking width on that side,
+  in one click
+* A Map key pane (shortcut `G`) shows every colour, line, symbol and surface on the map beside what it means
+
+#### Lanes and junctions
+* The Lane tags check finds a `width` narrower than its lanes add up to, bus lanes counted in `lanes:bus` but not
+  marked on a lane (and marks the kerb-side lanes), the old `opposite_*` cycleway and `busway=lane` values (and
+  upgrades them), lanes turning off at a road's dead end, and a merging lane whose road carries on with as many lanes
+
+#### Website
+* The front page describes the Measure tool, the Map key and the new checks
+
+# 26.11.08r2
+##### 2026-Nov-08
+
+#### Roads and signs
+* UK crossings have their controlled area painted on the road: zig-zags along both kerbs and the centre line on
+  each approach (stopping short of junctions), a give way line before a zebra or a stop line before a signal
+  crossing, and Belisha beacons at each end of a zebra
+* Tactile paving (`tactile_paving=yes`) is laid at each end of a crossing, red at signals and buff elsewhere
+* Advanced stop lines (`cycleway=asl`) are drawn with both stop lines, the green box and a cycle symbol
+* Flashing amber, lane control and emergency signals (`traffic_signals=*`) have heads of their own, and the first
+  two no stop line
+* Bus bays (`bus_bay=left|right|both`) are a layby the kerb goes round, with the yellow BUS STOP box in the UK
+* Traffic calming tagged on a road way (a long table, rumble strips) covers that way
+* Escape lanes (`highway=escape`) and guided busways (`highway=bus_guideway`) are drawn as roads
+* Road areas, traffic islands and car parks mapped as multipolygons are drawn, with their holes
+
+#### Lanes and junctions
+* Cycle lanes show their details: a dashed line for an advisory lane (`cycleway:<side>:lane`), a painted buffer,
+  bollards, posts, kerbs or planters keeping them apart (`cycleway:<side>:separation`), their colour
+  (`cycleway:<side>:surface:colour`), and cycle symbols pointing the way their cycles go (`cycleway:<side>:oneway`);
+  each side's details can be set under the Cycleway field
+* Shared lanes (`cycleway=shared_lane`) have cycle symbols with chevrons, and shared bus lanes (`share_busway`)
+  cycle symbols in the bus lane
+* UK bus lanes have BUS LANE painted along them and a wide solid line beside them, and lanes with
+  `surface:colour` are drawn in that colour
+* Bus lanes tagged the old way (`busway:<side>=lane`) are drawn, and the Number of lanes field offers to upgrade
+  them to lanes of their own
+* Pavements can be a pedestrian lane on the road (`sidewalk=lane`), and are drawn with their surface and kerb
+  (`sidewalk:<side>:surface`, `sidewalk:<side>:kerb`)
+* Lane labels show restrictions (no HGV, HGV lane, height, width and weight limits), the destination sign's symbol
+  (`destination:symbol`) and its colour (`destination:colour`)
+
+#### Website
+* The front page mentions the UK markings Lane Studio draws
+
+# 26.11.08
+##### 2026-Nov-08
+
+#### Lanes and junctions
+* A road's `width` is kerb to kerb, as the wiki says: cycle lanes and parking on the road are inside it, so roads
+  with parking or a cycle lane are no longer drawn too wide. Lanes without a `width:lanes` share what the tagged
+  ones leave, and `width:carriageway` and `est_width` are read too
+* A lane closed to other traffic but open to buses, PSVs, taxis or cycles (`access:lanes=no` with `bus:lanes=yes`)
+  is drawn as a bus, PSV, taxi or cycle lane instead of a lane with no access; `cycleway:lanes=lane` is a cycle lane,
+  and the lanes of a busway are bus lanes
+* Lanes with no turn arrows of their own take the road's plain `turn`, `turn:forward` or `turn:backward`, on the map
+  and in routing
+* Lanes are labelled with the road's `destination` (on a one-way road), `destination:forward`,
+  `destination:backward` and `destination:ref` when they have none of their own, and with up to two destinations
+
+#### Roads and signs
+* Cycle lanes and tracks are drawn at their tagged width (`cycleway:<side>:width`), and a painted cycle lane is
+  inside the kerb with a white line beside the lanes
+* The old `cycleway=opposite_lane` on a one-way road is one contraflow lane on the side its cycles keep to, not
+  one on each side; the Cycleway field offers to upgrade it to `cycleway:<side>=lane` + `cycleway:<side>:oneway=-1`
+  + `oneway:bicycle=no`. Shared bus lane (`share_busway`) can be picked
+* Crossings with signals and no markings tagged have two rows of studs in the UK, as pelican, puffin, toucan and
+  pegasus crossings do; a tiger crossing (`crossing_ref=tiger`) is a zebra with a cycle crossing beside it;
+  `crossing:markings` with several values (`zebra;dots`) paints them all, and `crossing:markings:colour` colours
+  the marks
+* A stop or give way sign with no `direction` on a two-way road faces the nearest junction along the road, not
+  the end with more nodes before it
+* The Speed Limit tool colours each direction by `maxspeed:forward` and `maxspeed:backward` (and the minimum
+  speeds' too), so roads with a limit for each direction are no longer shown as having none
+
 # 26.11.07r3
 ##### 2026-Nov-07
 
