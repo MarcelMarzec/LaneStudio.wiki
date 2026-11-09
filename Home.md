@@ -28,5 +28,5 @@ features) works as in iD.
 Questions: [FAQ](FAQ). Developers: [Architecture](ARCHITECTURE), [Running locally](Running-Locally),
 [Code map](Code-Map), [API](API), [Releasing](RELEASING). What changed: [Changelog](CHANGELOG).
 
-Not built yet: turbo roundabouts with one way per lane (drawn, not specially handled), editing `:conditional` lane
-tags (kept and shown), translations of Lane Studio's own strings, and browser tests against the dev server.
+Not built yet: turbo roundabouts with one way per lane (drawn, not specially handled), `:conditional` lane tags
+other than access and speed limits (kept and shown), translations of Lane Studio's own strings, and browser tests against the dev server.

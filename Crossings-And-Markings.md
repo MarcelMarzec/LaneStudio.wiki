@@ -70,3 +70,24 @@ hatched for rumble strips and the rest.
 
 Lines, areas and text drawn from `stroke` (or `stroke:left|right`), `pattern`, `width`, `dasharray`, `colour` and
 `inscription`, edited in their own sidebar section. Box junctions are areas with `road_marking=box_junction`.
+
+### Hatched areas and chevrons
+
+Map the painted area as its own area (Add Area → **Chevron area** or **Hatched area**, which add all the tags below),
+drawn round its outline at whatever width it has:
+
+| Marking | Tags |
+| --- | --- |
+| Hatched area between lanes (ghost island) | `road_marking=restriction`, `pattern=stripes`, `stroke=solid` (or `dashed` for a broken edge line) |
+| Chevrons (between a motorway and a slip road) | `road_marking=restriction`, `pattern=chevron`, `stroke=solid` |
+| Lane lines beside it | `change:lanes` on the road ([Lanes](Lanes)), or `road_marking=lane_divider` + `stroke=*` as a way |
+
+`area:highway=prohibited` and `road_marking=hatched|gore_chevron` are read too (the wiki prefers the tags above).
+
+- Stripes run at 45° to the area; chevrons point back at the traffic coming towards them on the nearest road, as UK
+  chevrons do (`direction=*`, the way the points face, overrides).
+- **Lanes fit round it**: lanes either side of an area between them part as wide as it is mapped. A road beside an
+  area that reaches towards another road (chevrons at a slip road) meets its edge: moved away where it would run over
+  it, pulled in (up to 4 m) where it stands off, its hard shoulder giving way. Lanes never move sideways more than 1 m
+  in 12, easing back to their own line past the area. Drawing only: tags are not changed. Areas painted across the whole road (box junctions)
+  or inside one lane (keep-clear markings) are left on the lanes.

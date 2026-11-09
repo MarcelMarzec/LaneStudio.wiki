@@ -8,6 +8,144 @@ Before versions were dates, builds were numbered 0.1.0 (12 to 21 October) and 0.
 21 October); each day's work is listed here under its date. Lane Studio is built on iD 2.43.0-dev;
 for the changes in iD itself, see [iD's changelog](https://github.com/openstreetmap/iD/blob/develop/CHANGELOG.md).
 
+# 26.11.09
+##### 2026-Nov-09
+
+#### Lanes and junctions
+* A slip road's lane runs on along the motorway's edge until its own way has drawn away, then follows it, instead of
+  bowing out and back (M5 at junction 14, M6 at the M6 Toll)
+* The motorway has no hard shoulder beside a slip lane leaving or joining it, until the slip road has drawn away
+* Lanes moving aside for chevrons or hatching never move more than 1 m sideways in 12 m, and ease back to their own
+  line past the area, so long areas no longer make roads wobble
+* Chevrons point back at the oncoming traffic, as UK chevrons do
+
+#### Editing
+* **Chevron area** in Add Area maps chevrons with all their tags (`road_marking=restriction`, `pattern=chevron`,
+  `stroke=solid`, `colour=white`); **Hatched area** does the same with `pattern=stripes`
+* Clicking a hard shoulder while drawing a line or area adds a point, as on a lane, instead of ending the drawing
+
+# 26.11.08r12
+##### 2026-Nov-08
+
+#### Lanes and junctions
+* A road beside chevrons or hatching that stands off from them is pulled in to meet their edge (up to 4 m), easing
+  back past their ends, so a slip road mapped down the middle of its carriageway no longer leaves a gap beside the
+  chevrons (M5 at junction 14)
+
+# 26.11.08r11
+##### 2026-Nov-08
+
+#### Lanes and junctions
+* Lane labels show the sign's arrow, street, European road number and country, toll lanes and how they are paid, bus
+  lanes and closures at times (`bus:lanes:conditional`, `lanes:bus:conditional`, `access:lanes:conditional`), and once
+  per direction the lorry limit, advised speed, limits at times and no lorry overtaking
+* Roads are fitted into carriageway areas mapped as multipolygons too
+
+#### Roads and signs
+* Priority signs at each end of a narrow stretch (`priority=forward|backward`): priority over oncoming vehicles
+  (GB 811) one way, give way to oncoming vehicles (GB 615) the other
+* Toll gantries (`highway=toll_gantry`) are drawn across the road
+* Street lamps, bus stop flags and shelters, traffic mirrors and milestones are drawn where they stand, and steps with
+  a ramp (`ramp`, `ramp:bicycle`, `ramp:stroller`, `ramp:wheelchair`) have it drawn up one side
+
+#### Railways
+* Electrified track (`electrified=contact_line`) has its contact wire and masts beside it (or the mapped
+  `power=catenary_mast`)
+* Semaphore signals (`railway:signal:main:form=semaphore`) are drawn as arms, and other countries' colour-light signals
+  red over green
+
+#### Map key
+* Street lamps, bus stops, traffic mirrors and milestones
+
+# 26.11.08r10
+##### 2026-Nov-08
+
+#### Editing
+* New road fields in Add field: **Speed limit for lorries** (`maxspeed:hgv`, in place of iD's), **Speed limit at
+  times** (`maxspeed:conditional`), **Priority on a narrow stretch** (`priority=forward|backward`) and **Motorroad**
+  (`motorroad=yes`), each with its i button
+* The centre line field sets whether lorries may overtake (`overtaking:hgv`)
+
+#### Routing tool
+* Cycles ride a one-way road against it where allowed (`oneway:bicycle=no`, a contraflow cycle lane), and buses
+  where `oneway:bus=no` or `oneway:psv=no`; cycles keep off motorroads (`motorroad=yes`)
+
+# 26.11.08r9
+##### 2026-Nov-08
+
+#### Lanes and junctions
+* A lane can be set to widen or narrow along the road (`width:lanes:start`, `width:lanes:end`), and is drawn
+  changing evenly from one end to the other
+* Turn arrows for a lane shifting over (`slide_left`, `slide_right`) and for a turn at the junction after next
+  (`next_left`, `next_right`), offered under **More turn arrows** in Add field; routes go straight on with them
+
+#### Editing
+* **Access at times** and **Speed limit at times** set a lane's `access:lanes:conditional` and
+  `maxspeed:lanes:conditional` as `value @ (condition)`, keeping the other lanes' conditions
+* New lane fields in Add field: the sign's street, European road number, arrow, country and symbol
+  (`destination:street|int_ref|arrow|country|symbol:lanes`), toll and payment by cash or card (`toll:lanes`,
+  `payment:cash:lanes`, `payment:cards:lanes`) and the width at each end, each with its i button
+
+# 26.11.08r8
+##### 2026-Nov-08
+
+#### Roads and signs
+* Solar panels (`power=generator`, `generator:source=solar`) are drawn dark blue with a grid of modules in rows across
+  the way they face (`generator:orientation` or `direction`), as areas or, mapped as a node, as big as their
+  `generator:solar:modules`; solar water heating (`generator:method=thermal`) is dark grey
+
+#### Map key
+* Solar panels
+
+# 26.11.08r7
+##### 2026-Nov-08
+
+#### Lanes and junctions
+* Lanes part round a hatched area or chevrons mapped between them (`road_marking=restriction` with `pattern=stripes`
+  or `chevron`), as wide as the area is drawn, and join again past it; a motorway and a slip road leaving it move
+  apart round the chevrons between them, the hard shoulder giving way
+* Hatching is drawn as stripes turned to the area, and chevrons point the way traffic runs on the road beside them;
+  an area's outline is drawn solid or broken (`stroke=solid|dashed`)
+
+#### Editing
+* **Painted area (hatching, chevrons)** in Add Area maps these markings; its pattern list has the wiki's values
+  (stripes, chevron, crosshatch, x, zigzag, chessboard, dots, solid), each named
+* The what's new menu shows bold text as bold
+
+#### Map key
+* Chevrons
+
+# 26.11.08r6
+##### 2026-Nov-08
+
+#### Editing
+* Centre line, Speed limit, Minimum speed, Structure and Active traffic management show only the value chosen, with
+  its sign, and a dropdown of all the others. Type to pick one: a name, a number (`35` sets 35 mph) or a short name
+  (`nsl`, `zone`, `double`, `tunnel`)
+* New road fields: **Advisory speed** (`maxspeed:advisory`, the plate under a warning sign) and **Structure** (bridge,
+  viaduct, tunnel, building passage, embankment, cutting, ford, covered), which puts a bridge up a layer and a tunnel
+  down one; they replace iD's fields for the same tags
+* The notes under Number of lanes, Centre line and Hard shoulder saying what was assumed are gone
+* iD's Preferences pane is gone: its third-party icons setting is in the Lane Studio pane, under Privacy
+
+#### Website
+* The roads shown when zoomed out below zoom 16 can be set when the site is built (`LOCATOR_OVERLAY_URL`), as Mapbox
+  serves iD's Locator Overlay only to iD's own sites
+
+# 26.11.08r5
+##### 2026-Nov-08
+
+#### Lanes and junctions
+* A motorway runs straight through a junction where a slip road leaves or joins it, even when the slip road has the
+  motorway's ref: its hard shoulder stops at the slip road's mouth and starts again past it, and a one-lane slip road
+  runs over the hard shoulder beside the outer lane instead of over lane 1 (M5 at junction 14)
+* A road dividing round a pair of bollards into two one-way halves that meet again is drawn as both halves side by
+  side, with no semicircle of guide lines round the island (Southmead, Bristol)
+
+#### Routing tool
+* Turning onto a road whose next stretch is too short to change lanes on, a route enters a lane that leads on, not a
+  right turn lane whose only turn is banned (Park Road onto the A17, Long Sutton)
+
 # 26.11.08r4
 ##### 2026-Nov-08
 
