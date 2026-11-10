@@ -75,4 +75,5 @@ graphs in code or load fixtures from real data (`test/spec/lanes/fixtures/`).
 ## Developer pages
 
 [Running locally](Running-Locally) · [Code map](Code-Map) · [iD core](iD-Core) ·
-[Customising](Customising) · [iD accessibility](iD-Accessibility)
+[Customising](Customising) · [iD accessibility](iD-Accessibility) ·
+[Website statistics](Statistics)

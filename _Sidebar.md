@@ -20,6 +20,7 @@
   * [iD core](iD-Core)
   * [Customising](Customising)
   * [iD accessibility](iD-Accessibility)
+  * [Statistics](Statistics)
 * [API](API)
 * [Contributing](CONTRIBUTING)
 * [Releasing](RELEASING)
