@@ -1,16 +1,16 @@
 # Tag coverage
 
-Every key and tag the OpenStreetMap wiki documents, and whether Lane Studio draws it: 9965 in all, 649 rendered, 791 could be, 8525 cannot be. One page per wiki group.
+Every key and tag the OpenStreetMap wiki documents, and whether Lane Studio draws it: 9965 in all, 578 rendered, 847 could be, 8540 cannot be. One page per wiki group.
 
 | Lane Studio | Means |
 | --- | --- |
-| ✅ Rendered | Drawn on the map, or used by the Routing tool (said so beside it) |
+| ✅ Rendered | Drawn on the map, or used by the Routing tool (said so beside it), with the guide page covering it |
 | 🟡 Could be rendered | On or beside the street, where Lane Studio's layer could draw it, but does not yet |
 | ❌ Cannot be rendered | Not a shape Lane Studio's street layer could draw; the reason is given |
 
 | Group | Keys and tags | ✅ | 🟡 | ❌ |
 | --- | --- | --- | --- | --- |
-| [Accessibility](Tags-Accessibility) | 41 | 9 | 8 | 24 |
+| [Accessibility](Tags-Accessibility) | 41 | 4 | 13 | 24 |
 | [Addresses](Tags-Addresses) | 229 | 0 | 0 | 229 |
 | [Advertising](Tags-Advertising) | 16 | 0 | 16 | 0 |
 | [Aerialways](Tags-Aerialways) | 25 | 0 | 0 | 25 |
@@ -23,7 +23,7 @@ Every key and tag the OpenStreetMap wiki documents, and whether Lane Studio draw
 | [Bicycles](Tags-Bicycles) | 52 | 0 | 52 | 0 |
 | [Boundaries](Tags-Boundaries) | 81 | 0 | 0 | 81 |
 | [Bridges](Tags-Bridges) | 43 | 4 | 38 | 1 |
-| [Buildings](Tags-Buildings) | 300 | 1 | 0 | 299 |
+| [Buildings](Tags-Buildings) | 300 | 0 | 0 | 300 |
 | [Buses](Tags-Buses) | 1 | 0 | 1 | 0 |
 | [Changeset](Tags-Changeset) | 6 | 0 | 0 | 6 |
 | [Children](Tags-Children) | 80 | 0 | 0 | 80 |
@@ -31,8 +31,8 @@ Every key and tag the OpenStreetMap wiki documents, and whether Lane Studio draw
 | [Clubs](Tags-Clubs) | 50 | 0 | 0 | 50 |
 | [Communications](Tags-Communications) | 49 | 0 | 0 | 49 |
 | [Crafts](Tags-Crafts) | 114 | 0 | 0 | 114 |
-| [Crossings](Tags-Crossings) | 32 | 28 | 4 | 0 |
-| [Cycleways](Tags-Cycleways) | 65 | 45 | 16 | 4 |
+| [Crossings](Tags-Crossings) | 32 | 21 | 11 | 0 |
+| [Cycleways](Tags-Cycleways) | 65 | 44 | 17 | 4 |
 | [Diplomacy](Tags-Diplomacy) | 30 | 0 | 0 | 30 |
 | [Education](Tags-Education) | 79 | 0 | 0 | 79 |
 | [Emergencies](Tags-Emergencies) | 110 | 2 | 9 | 99 |
@@ -42,7 +42,7 @@ Every key and tag the OpenStreetMap wiki documents, and whether Lane Studio draw
 | [GPS](Tags-GPS) | 8 | 0 | 0 | 8 |
 | [Hazards](Tags-Hazards) | 73 | 0 | 0 | 73 |
 | [Health](Tags-Health) | 141 | 0 | 0 | 141 |
-| [Highways](Tags-Highways) | 304 | 154 | 135 | 15 |
+| [Highways](Tags-Highways) | 304 | 143 | 146 | 15 |
 | [Hiking](Tags-Hiking) | 7 | 0 | 0 | 7 |
 | [Historic](Tags-Historic) | 250 | 0 | 5 | 245 |
 | [Import](Tags-Import) | 19 | 0 | 0 | 19 |
@@ -69,12 +69,12 @@ Every key and tag the OpenStreetMap wiki documents, and whether Lane Studio draw
 | [Police](Tags-Police) | 15 | 0 | 0 | 15 |
 | [Power](Tags-Power) | 224 | 11 | 7 | 206 |
 | [Products](Tags-Products) | 8 | 0 | 0 | 8 |
-| [Properties](Tags-Properties) | 1172 | 85 | 52 | 1035 |
+| [Properties](Tags-Properties) | 1172 | 83 | 54 | 1035 |
 | [Public transport](Tags-Public-Transport) | 75 | 2 | 68 | 5 |
-| [Railways](Tags-Railways) | 270 | 73 | 193 | 4 |
+| [Railways](Tags-Railways) | 270 | 45 | 221 | 4 |
 | [References](Tags-References) | 485 | 1 | 0 | 484 |
 | [Religion](Tags-Religion) | 58 | 0 | 0 | 58 |
-| [Restrictions](Tags-Restrictions) | 423 | 113 | 41 | 269 |
+| [Restrictions](Tags-Restrictions) | 423 | 99 | 41 | 283 |
 | [Riding](Tags-Riding) | 1 | 0 | 0 | 1 |
 | [Routes](Tags-Routes) | 152 | 1 | 0 | 151 |
 | [Shops](Tags-Shops) | 363 | 0 | 0 | 363 |
@@ -89,7 +89,7 @@ Every key and tag the OpenStreetMap wiki documents, and whether Lane Studio draw
 | [Water](Tags-Water) | 26 | 0 | 0 | 26 |
 | [Water management](Tags-Water-Management) | 58 | 0 | 1 | 57 |
 | [Waterways](Tags-Waterways) | 83 | 0 | 1 | 82 |
-| [Other](Tags-Other) | 423 | 9 | 24 | 390 |
+| [Other](Tags-Other) | 423 | 7 | 26 | 390 |
 
 ## How it is made
 
