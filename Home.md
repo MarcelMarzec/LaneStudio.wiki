@@ -25,7 +25,7 @@ features) works as in iD.
 | [Tools](Tools) | Routing, Speed Limit and Measure |
 | [Checks](Checks) | The Lane tags rule in the Issues pane |
 
-Questions: [FAQ](FAQ). Developers: [Architecture](ARCHITECTURE), [Running locally](Running-Locally),
+Questions: [FAQ](FAQ). Which of the wiki's keys and tags Lane Studio draws: [Tag coverage](TAGS). Developers: [Architecture](ARCHITECTURE), [Running locally](Running-Locally),
 [Code map](Code-Map), [API](API), [Releasing](RELEASING). What changed: [Changelog](CHANGELOG).
 
 Not built yet: turbo roundabouts with one way per lane (drawn, not specially handled), `:conditional` lane tags
