@@ -7,28 +7,28 @@ The wiki's keys and tags in its group "restrictions", and whether Lane Studio dr
 | --- | --- | --- | --- |
 | [`*:conditional=*`](https://wiki.openstreetmap.org/wiki/Key:*:conditional) | approved | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`*:min_payment=*`](https://wiki.openstreetmap.org/wiki/Key:*:min_payment) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`access=*`](https://wiki.openstreetmap.org/wiki/Key:access) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`access=agricultural`](https://wiki.openstreetmap.org/wiki/Tag:access=agricultural) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`access=customers`](https://wiki.openstreetmap.org/wiki/Tag:access=customers) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`access=delivery`](https://wiki.openstreetmap.org/wiki/Tag:access=delivery) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`access=designated`](https://wiki.openstreetmap.org/wiki/Tag:access=designated) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`access=destination`](https://wiki.openstreetmap.org/wiki/Tag:access=destination) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`access=discouraged`](https://wiki.openstreetmap.org/wiki/Tag:access=discouraged) | — | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`access=dismount`](https://wiki.openstreetmap.org/wiki/Tag:access=dismount) | — | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`access=employees`](https://wiki.openstreetmap.org/wiki/Tag:access=employees) | in use | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`access=forestry`](https://wiki.openstreetmap.org/wiki/Tag:access=forestry) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`access=*`](https://wiki.openstreetmap.org/wiki/Key:access) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`access=agricultural`](https://wiki.openstreetmap.org/wiki/Tag:access=agricultural) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`access=customers`](https://wiki.openstreetmap.org/wiki/Tag:access=customers) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`access=delivery`](https://wiki.openstreetmap.org/wiki/Tag:access=delivery) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`access=designated`](https://wiki.openstreetmap.org/wiki/Tag:access=designated) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`access=destination`](https://wiki.openstreetmap.org/wiki/Tag:access=destination) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`access=discouraged`](https://wiki.openstreetmap.org/wiki/Tag:access=discouraged) | — | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`access=dismount`](https://wiki.openstreetmap.org/wiki/Tag:access=dismount) | — | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`access=employees`](https://wiki.openstreetmap.org/wiki/Tag:access=employees) | in use | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`access=forestry`](https://wiki.openstreetmap.org/wiki/Tag:access=forestry) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`access=license`](https://wiki.openstreetmap.org/wiki/Tag:access=license) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`access=members`](https://wiki.openstreetmap.org/wiki/Tag:access=members) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`access=military`](https://wiki.openstreetmap.org/wiki/Tag:access=military) | in use | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`access=no`](https://wiki.openstreetmap.org/wiki/Tag:access=no) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`access=military`](https://wiki.openstreetmap.org/wiki/Tag:access=military) | in use | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`access=no`](https://wiki.openstreetmap.org/wiki/Tag:access=no) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`access=optional_sidepath`](https://wiki.openstreetmap.org/wiki/Tag:access=optional_sidepath) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`access=permissive`](https://wiki.openstreetmap.org/wiki/Tag:access=permissive) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`access=permit`](https://wiki.openstreetmap.org/wiki/Tag:access=permit) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`access=private`](https://wiki.openstreetmap.org/wiki/Tag:access=private) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`access=residents`](https://wiki.openstreetmap.org/wiki/Tag:access=residents) | in use | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`access=students`](https://wiki.openstreetmap.org/wiki/Tag:access=students) | in use | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`access=unknown`](https://wiki.openstreetmap.org/wiki/Tag:access=unknown) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`access=yes`](https://wiki.openstreetmap.org/wiki/Tag:access=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`access=permissive`](https://wiki.openstreetmap.org/wiki/Tag:access=permissive) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`access=permit`](https://wiki.openstreetmap.org/wiki/Tag:access=permit) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`access=private`](https://wiki.openstreetmap.org/wiki/Tag:access=private) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`access=residents`](https://wiki.openstreetmap.org/wiki/Tag:access=residents) | in use | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`access=students`](https://wiki.openstreetmap.org/wiki/Tag:access=students) | in use | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`access=unknown`](https://wiki.openstreetmap.org/wiki/Tag:access=unknown) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`access=yes`](https://wiki.openstreetmap.org/wiki/Tag:access=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`access:conditional=*`](https://wiki.openstreetmap.org/wiki/Key:access:conditional) | de facto | ✅ Rendered | [Areas And Surfaces](Areas-And-Surfaces) |
 | [`access:covid19=*`](https://wiki.openstreetmap.org/wiki/Key:access:covid19) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`access:delivery=*`](https://wiki.openstreetmap.org/wiki/Key:access:delivery) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
@@ -46,26 +46,26 @@ The wiki's keys and tags in its group "restrictions", and whether Lane Studio dr
 | [`baby=no`](https://wiki.openstreetmap.org/wiki/Tag:baby=no) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`barrier:personnel=*`](https://wiki.openstreetmap.org/wiki/Key:barrier:personnel) | approved | 🟡 Could be rendered | On or beside the street: Lane Studio's street layer could draw it |
 | [`bdouble=*`](https://wiki.openstreetmap.org/wiki/Key:bdouble) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`bicycle=*`](https://wiki.openstreetmap.org/wiki/Key:bicycle) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`bicycle=*`](https://wiki.openstreetmap.org/wiki/Key:bicycle) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`bicycle=customers`](https://wiki.openstreetmap.org/wiki/Tag:bicycle=customers) | de facto | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`bicycle=designated`](https://wiki.openstreetmap.org/wiki/Tag:bicycle=designated) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`bicycle=designated`](https://wiki.openstreetmap.org/wiki/Tag:bicycle=designated) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`bicycle=discouraged`](https://wiki.openstreetmap.org/wiki/Tag:bicycle=discouraged) | de facto | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`bicycle=dismount`](https://wiki.openstreetmap.org/wiki/Tag:bicycle=dismount) | in use | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`bicycle=no`](https://wiki.openstreetmap.org/wiki/Tag:bicycle=no) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`bicycle=dismount`](https://wiki.openstreetmap.org/wiki/Tag:bicycle=dismount) | in use | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`bicycle=no`](https://wiki.openstreetmap.org/wiki/Tag:bicycle=no) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`bicycle=optional_sidepath`](https://wiki.openstreetmap.org/wiki/Tag:bicycle=optional_sidepath) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`bicycle=permissive`](https://wiki.openstreetmap.org/wiki/Tag:bicycle=permissive) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`bicycle=private`](https://wiki.openstreetmap.org/wiki/Tag:bicycle=private) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`bicycle=use_sidepath`](https://wiki.openstreetmap.org/wiki/Tag:bicycle=use_sidepath) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`bicycle=yes`](https://wiki.openstreetmap.org/wiki/Tag:bicycle=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`bicycle=permissive`](https://wiki.openstreetmap.org/wiki/Tag:bicycle=permissive) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`bicycle=private`](https://wiki.openstreetmap.org/wiki/Tag:bicycle=private) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`bicycle=use_sidepath`](https://wiki.openstreetmap.org/wiki/Tag:bicycle=use_sidepath) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`bicycle=yes`](https://wiki.openstreetmap.org/wiki/Tag:bicycle=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`bicycle:lanes=*`](https://wiki.openstreetmap.org/wiki/Key:bicycle:lanes) | in use | ✅ Rendered | [Lanes](Lanes) |
 | [`bicycle:pushing=*`](https://wiki.openstreetmap.org/wiki/Key:bicycle:pushing) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`bikini=*`](https://wiki.openstreetmap.org/wiki/Key:bikini) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`boat=*`](https://wiki.openstreetmap.org/wiki/Key:boat) | de facto | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`bus=*`](https://wiki.openstreetmap.org/wiki/Key:bus) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`bus=designated`](https://wiki.openstreetmap.org/wiki/Tag:bus=designated) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`bus=no`](https://wiki.openstreetmap.org/wiki/Tag:bus=no) | in use | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`bus=*`](https://wiki.openstreetmap.org/wiki/Key:bus) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`bus=designated`](https://wiki.openstreetmap.org/wiki/Tag:bus=designated) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`bus=no`](https://wiki.openstreetmap.org/wiki/Tag:bus=no) | in use | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`bus=school`](https://wiki.openstreetmap.org/wiki/Tag:bus=school) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`bus=yes`](https://wiki.openstreetmap.org/wiki/Tag:bus=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`bus=yes`](https://wiki.openstreetmap.org/wiki/Tag:bus=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`bus:lanes=*`](https://wiki.openstreetmap.org/wiki/Key:bus:lanes) | de facto | ✅ Rendered | [Lanes](Lanes) |
 | [`bus:lanes:backward=*`](https://wiki.openstreetmap.org/wiki/Key:bus:lanes:backward) | in use | 🟡 Could be rendered | Read per lane in the Lanes section, not drawn |
 | [`bus:lanes:forward=*`](https://wiki.openstreetmap.org/wiki/Key:bus:lanes:forward) | in use | 🟡 Could be rendered | Read per lane in the Lanes section, not drawn |
@@ -111,21 +111,21 @@ The wiki's keys and tags in its group "restrictions", and whether Lane Studio dr
 | [`enforcement=*`](https://wiki.openstreetmap.org/wiki/Key:enforcement) | approved | ✅ Rendered | [Signs](Signs) |
 | [`enforcement=average_speed`](https://wiki.openstreetmap.org/wiki/Tag:enforcement=average_speed) | in use | ✅ Rendered | [Signs](Signs) |
 | [`engine_brake=*`](https://wiki.openstreetmap.org/wiki/Key:engine_brake) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`except=*`](https://wiki.openstreetmap.org/wiki/Key:except) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`except=*`](https://wiki.openstreetmap.org/wiki/Key:except) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Routing](Routing) |
 | [`female=*`](https://wiki.openstreetmap.org/wiki/Key:female) | de facto | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`female:conditional=*`](https://wiki.openstreetmap.org/wiki/Key:female:conditional) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`female:transgender=*`](https://wiki.openstreetmap.org/wiki/Key:female:transgender) | approved | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`fire=*`](https://wiki.openstreetmap.org/wiki/Key:fire) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`firearms=*`](https://wiki.openstreetmap.org/wiki/Key:firearms) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`fishing=*`](https://wiki.openstreetmap.org/wiki/Key:fishing) | de facto | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`foot=*`](https://wiki.openstreetmap.org/wiki/Key:foot) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`foot=designated`](https://wiki.openstreetmap.org/wiki/Tag:foot=designated) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`foot=*`](https://wiki.openstreetmap.org/wiki/Key:foot) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`foot=designated`](https://wiki.openstreetmap.org/wiki/Tag:foot=designated) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`foot=destination`](https://wiki.openstreetmap.org/wiki/Tag:foot=destination) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`foot=no`](https://wiki.openstreetmap.org/wiki/Tag:foot=no) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`foot=permissive`](https://wiki.openstreetmap.org/wiki/Tag:foot=permissive) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`foot=private`](https://wiki.openstreetmap.org/wiki/Tag:foot=private) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`foot=no`](https://wiki.openstreetmap.org/wiki/Tag:foot=no) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`foot=permissive`](https://wiki.openstreetmap.org/wiki/Tag:foot=permissive) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`foot=private`](https://wiki.openstreetmap.org/wiki/Tag:foot=private) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`foot=use_sidepath`](https://wiki.openstreetmap.org/wiki/Tag:foot=use_sidepath) | de facto | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`foot=yes`](https://wiki.openstreetmap.org/wiki/Tag:foot=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`foot=yes`](https://wiki.openstreetmap.org/wiki/Tag:foot=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`foot:backward=*`](https://wiki.openstreetmap.org/wiki/Key:foot:backward) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`foot:forward=*`](https://wiki.openstreetmap.org/wiki/Key:foot:forward) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`foraging=*`](https://wiki.openstreetmap.org/wiki/Key:foraging) | approved | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
@@ -134,16 +134,16 @@ The wiki's keys and tags in its group "restrictions", and whether Lane Studio dr
 | [`funicular=*`](https://wiki.openstreetmap.org/wiki/Key:funicular) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`gender_segregated=*`](https://wiki.openstreetmap.org/wiki/Key:gender_segregated) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`golf_cart=*`](https://wiki.openstreetmap.org/wiki/Key:golf_cart) | approved | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`goods=*`](https://wiki.openstreetmap.org/wiki/Key:goods) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`goods=*`](https://wiki.openstreetmap.org/wiki/Key:goods) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`hand_cart=*`](https://wiki.openstreetmap.org/wiki/Key:hand_cart) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`hazmat=*`](https://wiki.openstreetmap.org/wiki/Key:hazmat) | approved | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`hazmat:water=permissive`](https://wiki.openstreetmap.org/wiki/Tag:hazmat:water=permissive) | in use | ✅ Rendered | [Areas And Surfaces](Areas-And-Surfaces) |
 | [`headlight=*`](https://wiki.openstreetmap.org/wiki/Key:headlight) | approved | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`headlight=required`](https://wiki.openstreetmap.org/wiki/Tag:headlight=required) | approved | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`hgv=*`](https://wiki.openstreetmap.org/wiki/Key:hgv) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`hgv=discouraged`](https://wiki.openstreetmap.org/wiki/Tag:hgv=discouraged) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`hgv=no_turnaround`](https://wiki.openstreetmap.org/wiki/Tag:hgv=no_turnaround) | in use | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`hgv=yes`](https://wiki.openstreetmap.org/wiki/Tag:hgv=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`hgv=*`](https://wiki.openstreetmap.org/wiki/Key:hgv) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`hgv=discouraged`](https://wiki.openstreetmap.org/wiki/Tag:hgv=discouraged) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`hgv=no_turnaround`](https://wiki.openstreetmap.org/wiki/Tag:hgv=no_turnaround) | in use | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`hgv=yes`](https://wiki.openstreetmap.org/wiki/Tag:hgv=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`hgv_articulated=*`](https://wiki.openstreetmap.org/wiki/Key:hgv_articulated) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`hgv:conditional=*`](https://wiki.openstreetmap.org/wiki/Key:hgv:conditional) | approved | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`horse=*`](https://wiki.openstreetmap.org/wiki/Key:horse) | de facto | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
@@ -175,7 +175,7 @@ The wiki's keys and tags in its group "restrictions", and whether Lane Studio dr
 | [`maxdiameter:physical=*`](https://wiki.openstreetmap.org/wiki/Key:maxdiameter:physical) | approved | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`maxdraft=*`](https://wiki.openstreetmap.org/wiki/Key:maxdraft) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`maxdraught=*`](https://wiki.openstreetmap.org/wiki/Key:maxdraught) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`maxheight=*`](https://wiki.openstreetmap.org/wiki/Key:maxheight) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`maxheight=*`](https://wiki.openstreetmap.org/wiki/Key:maxheight) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Routing](Routing) |
 | [`maxheight=default`](https://wiki.openstreetmap.org/wiki/Tag:maxheight=default) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`maxheight:legal=*`](https://wiki.openstreetmap.org/wiki/Key:maxheight:legal) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`maxheight:physical=*`](https://wiki.openstreetmap.org/wiki/Key:maxheight:physical) | in use | ✅ Rendered | [Areas And Surfaces](Areas-And-Surfaces) |
@@ -222,7 +222,7 @@ The wiki's keys and tags in its group "restrictions", and whether Lane Studio dr
 | [`maxspeed:variable=*`](https://wiki.openstreetmap.org/wiki/Key:maxspeed:variable) | approved | ✅ Rendered | [Road Fields](Road-Fields) |
 | [`maxstay=*`](https://wiki.openstreetmap.org/wiki/Key:maxstay) | approved | ❌ Cannot be rendered | Information, not a shape on the ground (iD shows it in the fields) |
 | [`maxunladenweight=*`](https://wiki.openstreetmap.org/wiki/Key:maxunladenweight) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`maxweight=*`](https://wiki.openstreetmap.org/wiki/Key:maxweight) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`maxweight=*`](https://wiki.openstreetmap.org/wiki/Key:maxweight) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Routing](Routing) |
 | [`maxweight:delivery=*`](https://wiki.openstreetmap.org/wiki/Key:maxweight:delivery) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`maxweight:signed=*`](https://wiki.openstreetmap.org/wiki/Key:maxweight:signed) | de facto | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`maxweight:signed=no`](https://wiki.openstreetmap.org/wiki/Tag:maxweight:signed=no) | de facto | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
@@ -244,22 +244,22 @@ The wiki's keys and tags in its group "restrictions", and whether Lane Studio dr
 | [`monorail=*`](https://wiki.openstreetmap.org/wiki/Key:monorail) | approved | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`moped=*`](https://wiki.openstreetmap.org/wiki/Key:moped) | de facto | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`moped=use_sidepath`](https://wiki.openstreetmap.org/wiki/Tag:moped=use_sidepath) | de facto | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`motor_vehicle=*`](https://wiki.openstreetmap.org/wiki/Key:motor_vehicle) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`motor_vehicle=agricultural`](https://wiki.openstreetmap.org/wiki/Tag:motor_vehicle=agricultural) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`motor_vehicle=*`](https://wiki.openstreetmap.org/wiki/Key:motor_vehicle) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`motor_vehicle=agricultural`](https://wiki.openstreetmap.org/wiki/Tag:motor_vehicle=agricultural) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`motor_vehicle=agricultural;forestry`](https://wiki.openstreetmap.org/wiki/Tag:motor_vehicle=agricultural;forestry) | de facto | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`motor_vehicle=delivery`](https://wiki.openstreetmap.org/wiki/Tag:motor_vehicle=delivery) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`motor_vehicle=designated`](https://wiki.openstreetmap.org/wiki/Tag:motor_vehicle=designated) | — | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`motor_vehicle=destination`](https://wiki.openstreetmap.org/wiki/Tag:motor_vehicle=destination) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`motor_vehicle=forestry`](https://wiki.openstreetmap.org/wiki/Tag:motor_vehicle=forestry) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`motor_vehicle=no`](https://wiki.openstreetmap.org/wiki/Tag:motor_vehicle=no) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`motor_vehicle=private`](https://wiki.openstreetmap.org/wiki/Tag:motor_vehicle=private) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`motor_vehicle=yes`](https://wiki.openstreetmap.org/wiki/Tag:motor_vehicle=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`motor_vehicle=delivery`](https://wiki.openstreetmap.org/wiki/Tag:motor_vehicle=delivery) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`motor_vehicle=designated`](https://wiki.openstreetmap.org/wiki/Tag:motor_vehicle=designated) | — | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`motor_vehicle=destination`](https://wiki.openstreetmap.org/wiki/Tag:motor_vehicle=destination) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`motor_vehicle=forestry`](https://wiki.openstreetmap.org/wiki/Tag:motor_vehicle=forestry) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`motor_vehicle=no`](https://wiki.openstreetmap.org/wiki/Tag:motor_vehicle=no) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`motor_vehicle=private`](https://wiki.openstreetmap.org/wiki/Tag:motor_vehicle=private) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`motor_vehicle=yes`](https://wiki.openstreetmap.org/wiki/Tag:motor_vehicle=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`motor_vehicle:conditional=*`](https://wiki.openstreetmap.org/wiki/Key:motor_vehicle:conditional) | de facto | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`motorboat=*`](https://wiki.openstreetmap.org/wiki/Key:motorboat) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`motorcar=*`](https://wiki.openstreetmap.org/wiki/Key:motorcar) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`motorcycle=*`](https://wiki.openstreetmap.org/wiki/Key:motorcycle) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`motorcycle=no`](https://wiki.openstreetmap.org/wiki/Tag:motorcycle=no) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`motorcycle=yes`](https://wiki.openstreetmap.org/wiki/Tag:motorcycle=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`motorcar=*`](https://wiki.openstreetmap.org/wiki/Key:motorcar) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`motorcycle=*`](https://wiki.openstreetmap.org/wiki/Key:motorcycle) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`motorcycle=no`](https://wiki.openstreetmap.org/wiki/Tag:motorcycle=no) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`motorcycle=yes`](https://wiki.openstreetmap.org/wiki/Tag:motorcycle=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`motorcycle:scale=*`](https://wiki.openstreetmap.org/wiki/Key:motorcycle:scale) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`motorhome=*`](https://wiki.openstreetmap.org/wiki/Key:motorhome) | de facto | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`motorroad=*`](https://wiki.openstreetmap.org/wiki/Key:motorroad) | de facto | ✅ Rendered | [Road Fields](Road-Fields) |
@@ -317,10 +317,10 @@ The wiki's keys and tags in its group "restrictions", and whether Lane Studio dr
 | [`private=military`](https://wiki.openstreetmap.org/wiki/Tag:private=military) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`private=residents`](https://wiki.openstreetmap.org/wiki/Tag:private=residents) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`private=students`](https://wiki.openstreetmap.org/wiki/Tag:private=students) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`psv=*`](https://wiki.openstreetmap.org/wiki/Key:psv) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`psv=designated`](https://wiki.openstreetmap.org/wiki/Tag:psv=designated) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`psv=no`](https://wiki.openstreetmap.org/wiki/Tag:psv=no) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`psv=yes`](https://wiki.openstreetmap.org/wiki/Tag:psv=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`psv=*`](https://wiki.openstreetmap.org/wiki/Key:psv) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`psv=designated`](https://wiki.openstreetmap.org/wiki/Tag:psv=designated) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`psv=no`](https://wiki.openstreetmap.org/wiki/Tag:psv=no) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`psv=yes`](https://wiki.openstreetmap.org/wiki/Tag:psv=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`psv:lanes=*`](https://wiki.openstreetmap.org/wiki/Key:psv:lanes) | de facto | ✅ Rendered | [Lanes](Lanes) |
 | [`psv:lanes:backward=*`](https://wiki.openstreetmap.org/wiki/Key:psv:lanes:backward) | in use | 🟡 Could be rendered | Read per lane in the Lanes section, not drawn |
 | [`psv:lanes:forward=*`](https://wiki.openstreetmap.org/wiki/Key:psv:lanes:forward) | in use | 🟡 Could be rendered | Read per lane in the Lanes section, not drawn |
@@ -330,12 +330,12 @@ The wiki's keys and tags in its group "restrictions", and whether Lane Studio dr
 | [`red_turn:right:bicycle=*`](https://wiki.openstreetmap.org/wiki/Key:red_turn:right:bicycle) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`red_turn:straight=*`](https://wiki.openstreetmap.org/wiki/Key:red_turn:straight) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`red_turn:straight:bicycle=*`](https://wiki.openstreetmap.org/wiki/Key:red_turn:straight:bicycle) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`restriction=*`](https://wiki.openstreetmap.org/wiki/Key:restriction) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`restriction=*`](https://wiki.openstreetmap.org/wiki/Key:restriction) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Routing](Routing) |
 | [`restriction=no_entry`](https://wiki.openstreetmap.org/wiki/Tag:restriction=no_entry) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`restriction=no_exit`](https://wiki.openstreetmap.org/wiki/Tag:restriction=no_exit) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`restriction=no_right_turn_on_red`](https://wiki.openstreetmap.org/wiki/Tag:restriction=no_right_turn_on_red) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`restriction=no_u_turn`](https://wiki.openstreetmap.org/wiki/Tag:restriction=no_u_turn) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`restriction:bicycle=*`](https://wiki.openstreetmap.org/wiki/Key:restriction:bicycle) | — | ✅ Rendered | [Tools](Tools) |
+| [`restriction=no_u_turn`](https://wiki.openstreetmap.org/wiki/Tag:restriction=no_u_turn) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Routing](Routing) |
+| [`restriction:bicycle=*`](https://wiki.openstreetmap.org/wiki/Key:restriction:bicycle) | — | ✅ Rendered | [Routing](Routing) |
 | [`restriction:bicycle=stop`](https://wiki.openstreetmap.org/wiki/Tag:restriction:bicycle=stop) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`retaining_wall=*`](https://wiki.openstreetmap.org/wiki/Key:retaining_wall) | — | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`retaining_wall=flood_wall`](https://wiki.openstreetmap.org/wiki/Tag:retaining_wall=flood_wall) | — | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
@@ -365,7 +365,7 @@ The wiki's keys and tags in its group "restrictions", and whether Lane Studio dr
 | [`surface:lanes=*`](https://wiki.openstreetmap.org/wiki/Key:surface:lanes) | in use | ✅ Rendered | [Lanes](Lanes) |
 | [`swimming=*`](https://wiki.openstreetmap.org/wiki/Key:swimming) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`tank=*`](https://wiki.openstreetmap.org/wiki/Key:tank) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`taxi=*`](https://wiki.openstreetmap.org/wiki/Key:taxi) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`taxi=*`](https://wiki.openstreetmap.org/wiki/Key:taxi) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`toll:designated=yes`](https://wiki.openstreetmap.org/wiki/Tag:toll:designated=yes) | de facto | 🟡 Could be rendered | On or beside the street: Lane Studio's street layer could draw it |
 | [`toll:hov=*`](https://wiki.openstreetmap.org/wiki/Key:toll:hov) | in use | 🟡 Could be rendered | On or beside the street: Lane Studio's street layer could draw it |
 | [`tourist_bus=*`](https://wiki.openstreetmap.org/wiki/Key:tourist_bus) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
@@ -400,13 +400,13 @@ The wiki's keys and tags in its group "restrictions", and whether Lane Studio dr
 | [`unisex=*`](https://wiki.openstreetmap.org/wiki/Key:unisex) | de facto | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`urban=*`](https://wiki.openstreetmap.org/wiki/Key:urban) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`url:restrictions=*`](https://wiki.openstreetmap.org/wiki/Key:url:restrictions) | — | ❌ Cannot be rendered | Information, not a shape on the ground (iD shows it in the fields) |
-| [`vehicle=*`](https://wiki.openstreetmap.org/wiki/Key:vehicle) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`vehicle=agricultural`](https://wiki.openstreetmap.org/wiki/Tag:vehicle=agricultural) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`vehicle=*`](https://wiki.openstreetmap.org/wiki/Key:vehicle) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`vehicle=agricultural`](https://wiki.openstreetmap.org/wiki/Tag:vehicle=agricultural) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`vehicle=agricultural;forestry`](https://wiki.openstreetmap.org/wiki/Tag:vehicle=agricultural;forestry) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
-| [`vehicle=destination`](https://wiki.openstreetmap.org/wiki/Tag:vehicle=destination) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`vehicle=forestry`](https://wiki.openstreetmap.org/wiki/Tag:vehicle=forestry) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`vehicle=no`](https://wiki.openstreetmap.org/wiki/Tag:vehicle=no) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
-| [`vehicle=yes`](https://wiki.openstreetmap.org/wiki/Tag:vehicle=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Tools](Tools) |
+| [`vehicle=destination`](https://wiki.openstreetmap.org/wiki/Tag:vehicle=destination) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`vehicle=forestry`](https://wiki.openstreetmap.org/wiki/Tag:vehicle=forestry) | approved | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`vehicle=no`](https://wiki.openstreetmap.org/wiki/Tag:vehicle=no) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
+| [`vehicle=yes`](https://wiki.openstreetmap.org/wiki/Tag:vehicle=yes) | de facto | ✅ Rendered | Routing tool: which vehicles may use the road or lane; [Access](Access) |
 | [`vehicle:conditional=*`](https://wiki.openstreetmap.org/wiki/Key:vehicle:conditional) | approved | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`zone=*`](https://wiki.openstreetmap.org/wiki/Key:zone) | in use | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
 | [`zone:Brupass=*`](https://wiki.openstreetmap.org/wiki/Key:zone:Brupass) | imported | ❌ Cannot be rendered | A rule or condition with nothing painted or built to draw |
