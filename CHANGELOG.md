@@ -8,6 +8,65 @@ Before versions were dates, builds were numbered 0.1.0 (12 to 21 October) and 0.
 21 October); each day's work is listed here under its date. Lane Studio is built on iD 2.43.0-dev;
 for the changes in iD itself, see [iD's changelog](https://github.com/openstreetmap/iD/blob/develop/CHANGELOG.md).
 
+# 26.11.15r5
+##### 2026-Nov-15
+
+#### Editing
+* Allowed Access starts with All, HGVs, Cars, Bicycles and Pedestrians (every other mode, Horses and Motor vehicles
+  among them, is in **+ Add access type**, or shown once tagged), and lists them All first, then the biggest vehicle
+  down to people on foot
+* A direction of a mode says which way it is by the compass: **HGVs heading north** (`hgv:forward`, going the way the
+  line is drawn) and **HGVs heading south** (`hgv:backward`), each explained in the list
+
+# 26.11.15r4
+##### 2026-Nov-15
+
+#### Routing tool
+* Roads turn the colour of their access for the vehicle picked: red where it may not go (`hgv=no`, or a bus lane for
+  a car), green where it may (`yes`), teal where it is designated, yellow where discouraged, blue for destination,
+  delivery or customers only, orange for private or permit; faded where the value comes from a key above the
+  vehicle's own (`access=private` for a lorry), edged with white dashes where a `:conditional` restriction changes
+  it, and the usual surface where nothing is tagged. Road areas take their own tags (the `hgv=yes` turning circle at
+  Carriden Industrial Estate, Bo'ness); the panel's key counts the roads in view of each colour
+* New vehicles: Motorcycle, Van (`goods`) and Taxi
+* Access keys are read down the wiki's hierarchy for each vehicle: a lorry no longer takes `goods=*`, which is vans
+  only
+
+# 26.11.15r3
+##### 2026-Nov-15
+
+#### Editing
+* iD's Allowed Access field covers every land transport mode and value the wiki lists (Key:access): a row for every
+  access key tagged (`hgv`, `psv`, `goods`, `hgv:forward`…), each value with what it means (`destination`, `delivery`,
+  `customers`, `permit`, `discouraged`, `use_sidepath`, `no_turnaround`…), and an empty row showing what it inherits
+  from the key above it (`hgv` from `motor_vehicle`, `vehicle`, `access`)
+* **+ Add access type** in the field adds any mode in the wiki's hierarchy (HGVs, vans, buses, taxis, emergency
+  vehicles, hazardous loads, disabled badge holders…), or one direction (`hgv:forward`) or times and conditions
+  (`hgv:conditional`) of a mode shown
+
+# 26.11.15r2
+##### 2026-Nov-15
+
+#### Roads and signs
+* Places mapped as areas (`place=island`, `islet`, `suburb`…) are no longer filled: Great Britain (`place=island`),
+  only partly loaded, washed over the roads and everything else on the map with iD's full fill; its outline is kept
+* The **Hide road areas and traffic islands** setting from 26.11.15 is taken out again: road areas and traffic
+  islands are always drawn
+
+# 26.11.15
+##### 2026-Nov-15
+
+#### Lanes and junctions
+* A two-way road splitting into a pair of one-way roads is no longer shifted onto one of them: each one-way road is
+  drawn where it is mapped, even with a side road at the same node (the service roads by the turning circle at
+  Carriden Industrial Estate, Bo'ness)
+* A road running into a turning circle mapped as an area (`area:highway=turning_circle`) is drawn from the junction up
+  to the area's edge, and the drawn turning head's kerb no longer shows inside the area
+
+#### Roads and signs
+* New setting **Hide road areas and traffic islands** (Lane Studio pane, `K`): leaves out `area:highway=*` road,
+  junction and turning circle areas and traffic islands, and draws the roads in them whole from their lines
+
 # 26.11.12r6
 ##### 2026-Nov-12
 

@@ -1,6 +1,6 @@
 # Tag coverage
 
-Every key and tag the OpenStreetMap wiki documents, and whether Lane Studio draws it: 9965 in all, 578 rendered, 847 could be, 8540 cannot be. One page per wiki group.
+Every key and tag the OpenStreetMap wiki documents, and whether Lane Studio draws it: 9975 in all, 597 rendered, 846 could be, 8532 cannot be. One page per wiki group.
 
 | Lane Studio | Means |
 | --- | --- |
@@ -23,7 +23,7 @@ Every key and tag the OpenStreetMap wiki documents, and whether Lane Studio draw
 | [Bicycles](Tags-Bicycles) | 52 | 0 | 52 | 0 |
 | [Boundaries](Tags-Boundaries) | 81 | 0 | 0 | 81 |
 | [Bridges](Tags-Bridges) | 43 | 4 | 38 | 1 |
-| [Buildings](Tags-Buildings) | 300 | 0 | 0 | 300 |
+| [Buildings](Tags-Buildings) | 304 | 0 | 0 | 304 |
 | [Buses](Tags-Buses) | 1 | 0 | 1 | 0 |
 | [Changeset](Tags-Changeset) | 6 | 0 | 0 | 6 |
 | [Children](Tags-Children) | 80 | 0 | 0 | 80 |
@@ -42,7 +42,7 @@ Every key and tag the OpenStreetMap wiki documents, and whether Lane Studio draw
 | [GPS](Tags-GPS) | 8 | 0 | 0 | 8 |
 | [Hazards](Tags-Hazards) | 73 | 0 | 0 | 73 |
 | [Health](Tags-Health) | 141 | 0 | 0 | 141 |
-| [Highways](Tags-Highways) | 304 | 143 | 146 | 15 |
+| [Highways](Tags-Highways) | 304 | 144 | 145 | 15 |
 | [Hiking](Tags-Hiking) | 7 | 0 | 0 | 7 |
 | [Historic](Tags-Historic) | 250 | 0 | 5 | 245 |
 | [Import](Tags-Import) | 19 | 0 | 0 | 19 |
@@ -52,7 +52,7 @@ Every key and tag the OpenStreetMap wiki documents, and whether Lane Studio draw
 | [Landuse](Tags-Landuse) | 119 | 2 | 0 | 117 |
 | [Leisure](Tags-Leisure) | 133 | 0 | 1 | 132 |
 | [Lifecycle](Tags-Lifecycle) | 57 | 3 | 0 | 54 |
-| [Man made](Tags-Man-Made) | 352 | 2 | 12 | 338 |
+| [Man made](Tags-Man-Made) | 355 | 2 | 12 | 341 |
 | [Marine](Tags-Marine) | 14 | 0 | 0 | 14 |
 | [Marine navigation](Tags-Marine-Navigation) | 410 | 0 | 0 | 410 |
 | [Maritime](Tags-Maritime) | 52 | 0 | 0 | 52 |
@@ -74,10 +74,10 @@ Every key and tag the OpenStreetMap wiki documents, and whether Lane Studio draw
 | [Railways](Tags-Railways) | 270 | 45 | 221 | 4 |
 | [References](Tags-References) | 485 | 1 | 0 | 484 |
 | [Religion](Tags-Religion) | 58 | 0 | 0 | 58 |
-| [Restrictions](Tags-Restrictions) | 423 | 99 | 41 | 283 |
+| [Restrictions](Tags-Restrictions) | 423 | 116 | 41 | 266 |
 | [Riding](Tags-Riding) | 1 | 0 | 0 | 1 |
-| [Routes](Tags-Routes) | 152 | 1 | 0 | 151 |
-| [Shops](Tags-Shops) | 363 | 0 | 0 | 363 |
+| [Routes](Tags-Routes) | 152 | 2 | 0 | 150 |
+| [Shops](Tags-Shops) | 362 | 0 | 0 | 362 |
 | [Social facilities](Tags-Social-Facilities) | 20 | 0 | 0 | 20 |
 | [Social networks](Tags-Social-Networks) | 4 | 0 | 0 | 4 |
 | [Sports](Tags-Sports) | 286 | 0 | 0 | 286 |
@@ -87,16 +87,16 @@ Every key and tag the OpenStreetMap wiki documents, and whether Lane Studio draw
 | [Vending machines](Tags-Vending-Machines) | 65 | 0 | 1 | 64 |
 | [Waste processing](Tags-Waste-Processing) | 36 | 0 | 2 | 34 |
 | [Water](Tags-Water) | 26 | 0 | 0 | 26 |
-| [Water management](Tags-Water-Management) | 58 | 0 | 1 | 57 |
+| [Water management](Tags-Water-Management) | 59 | 0 | 1 | 58 |
 | [Waterways](Tags-Waterways) | 83 | 0 | 1 | 82 |
-| [Other](Tags-Other) | 423 | 7 | 26 | 390 |
+| [Other](Tags-Other) | 426 | 7 | 26 | 393 |
 
 ## How it is made
 
-- Read from the wiki on 2026-11-12: every English `Key:` and `Tag:` page in the trees of
+- Read from the wiki on 2026-11-15: every English `Key:` and `Tag:` page in the trees of
   [Category:Tags](https://wiki.openstreetmap.org/wiki/Category:Tags) (845 categories,
   5 levels deep) and [Category:Features](https://wiki.openstreetmap.org/wiki/Category:Features)
-  (6544 categories, 5 levels), translations left out, going
+  (6545 categories, 5 levels), translations left out, going
   deeper until a level adds no more keys or tags; and every one [Map features](https://wiki.openstreetmap.org/wiki/Map_features)
   links to.
 - Kept: the statuses approved, de facto, in use, imported, undefined and none given. Left out: proposed and voting
