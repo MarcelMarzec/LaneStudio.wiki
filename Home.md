@@ -24,7 +24,8 @@ features) works as in iD.
 | [Signs](Signs) | Traffic signs, cameras, road numbers, speed roundels |
 | [Railways](Railways) | Track, level crossings, platforms, signals |
 | [Routing](Routing) | Where traffic in a lane can go, for each vehicle |
-| [Tools](Tools) | Speed Limit, Measure and the Map key |
+| [Connectivity](Connectivity) | How lanes connect through junctions, and `type=connectivity` relations |
+| [Tools](Tools) | Speed Limit and the Map key |
 | [Checks](Checks) | The Lane tags rule in the Issues pane |
 
 Questions: [FAQ](FAQ). Which of the wiki's keys and tags Lane Studio draws: [Tag coverage](TAGS). Developers: [Architecture](ARCHITECTURE), [Running locally](Running-Locally),

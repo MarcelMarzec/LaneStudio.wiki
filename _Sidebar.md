@@ -13,6 +13,7 @@
   * [Signs](Signs)
   * [Railways](Railways)
   * [Routing](Routing)
+  * [Connectivity](Connectivity)
   * [Tools](Tools)
   * [Checks](Checks)
 * [FAQ](FAQ)
