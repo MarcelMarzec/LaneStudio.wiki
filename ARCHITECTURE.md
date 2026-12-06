@@ -81,7 +81,16 @@ and view are the same, layouts cached per way version (`cachedLayout`), and attr
 ## Walkthrough and help
 
 `uiIntroSetChapters` gives iD's walkthrough Lane Studio's chapters (`ui/intro.ts`), and `uiPaneHelpAddDocs` puts
-Lane Studio's pages first in the Help pane (`ui/help.ts`); their text is `_lanes.intro` and `_lanes.help`.
+Lane Studio's pages first in the Help pane (`ui/help.ts`); their text is `_lanes.intro` and `_lanes.help`. `uiIntro`'s
+`chapter` option starts the walkthrough at one chapter: the one-time offer of the Reporting chapter (`ui/report_intro.ts`).
+
+## Lanes in the address and reports
+
+- `core/lane_hash.ts` keeps `lane=1,2` in the address with `id` (iD's hash): lanes numbered left to right along the way
+  (`laneRefsInWayOrder`), written when `laneState` changes and read back once iD has selected the way.
+- The Report pane (`ui/pane_report.ts`, added with `uiInitAddPane(…, { ownGroup: true })`) writes a report from the
+  features and lanes picked (`core/report.ts`) and posts it to the website's `report.php`, which opens a GitHub issue
+  or emails it; it lists the `rendering` issues read from GitHub's API. [Reports](Reports).
 
 ## Tests
 
@@ -92,4 +101,4 @@ graphs in code or load fixtures from real data (`test/spec/lanes/fixtures/`).
 
 [Running locally](Running-Locally) · [Code map](Code-Map) · [iD core](iD-Core) ·
 [Customising](Customising) · [iD accessibility](iD-Accessibility) ·
-[Website statistics](Statistics)
+[Website statistics](Statistics) · [Reports](Reports)
