@@ -8,6 +8,27 @@ Before versions were dates, builds were numbered 0.1.0 (12 to 21 October) and 0.
 21 October); each day's work is listed here under its date. Lane Studio is built on iD 2.43.0-dev;
 for the changes in iD itself, see [iD's changelog](https://github.com/openstreetmap/iD/blob/develop/CHANGELOG.md).
 
+# 26.12.07r2
+##### 2026-Dec-07
+
+#### Lanes and junctions
+* Where kerb lines are mapped both sides of a road with no width tagged, its lanes are drawn up to 15% narrower or wider to fit between them, so they no longer run over the kerbs (Mytnaya Street, Moscow: seven lanes between kerbs 23.9 m apart), and no longer judder where the road reaches a fork
+* A link running on out of a road's lanes keeps inside the kerb beside it as it turns, following the kerb round the corner rather than cutting across it (the link from Mytnaya Street to Apakov Passage, reported in issue #1)
+* Two roads mapped closer than their lanes are wide share the room between them, so neither's lanes lie over the other's (Apakov Passage's two carriageways, Moscow)
+* A road joining another with fewer lanes lines up with them even where the lanes are wider than 3.5 m: Apakov Passage runs on into the two left lanes it gives, beside the link joining on the right, with no lanes overlapping where they meet
+
+#### Routing tool
+* Routes turning left from Mytnaya Street into Apakov Passage run in Apakov Passage's own lanes, not over the lanes of its other carriageway
+
+# 26.12.07
+##### 2026-Dec-07
+
+#### Lanes and junctions
+* A two-way road dividing lane for lane into a two-way road and a one-way link is drawn as a fork: each lane runs on into its road, with no box the length of the fork swallowing the link's lanes (Mytnaya Street, Moscow, where the link w1169101421 leaves, reported in issue #1)
+* The road carrying on from such a fork keeps to where the lanes it continues are, rather than bending back to its own line just past the fork
+* A road area mapped on its own (`area:highway`, a closed way or a multipolygon such as r4212470) is the surface of every road running into it, not only the one it was matched to: those roads no longer draw their own carriageway and kerbs over it, so it no longer shows lighter where they overlap
+* Lanes keep their line past a kerb stepping back for a layby or parking bays, and no longer jag where a push off one kerb meets a pull towards the next (Apakov Passage, Moscow)
+
 # 26.12.06r2
 ##### 2026-Dec-06
 
