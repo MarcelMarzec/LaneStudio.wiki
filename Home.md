@@ -34,7 +34,7 @@ features) works as in iD.
 | [Checks](Checks) | The Lane tags rule in the Issues pane |
 | [Reporting](Reporting) | The Report pane: sending a drawing problem, and the reports already made |
 
-Questions: [FAQ](FAQ). Which of the wiki's keys and tags Lane Studio draws: [Tag coverage](TAGS). Developers: [Architecture](ARCHITECTURE), [Running locally](Running-Locally),
+Questions: [FAQ](FAQ). Which of the wiki's keys and tags Lane Studio draws: [Tag coverage](TAGS) (proposed ones: [Proposed tags](Tags-Proposed)). Developers: [Architecture](ARCHITECTURE), [Running locally](Running-Locally),
 [Code map](Code-Map), [API](API), [Releasing](RELEASING), [Reports](Reports). What changed: [Changelog](CHANGELOG).
 
 Not built yet: turbo roundabouts with one way per lane (drawn, not specially handled), `:conditional` lane tags
